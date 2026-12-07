@@ -1,6 +1,6 @@
-<p align="center"><img src="assets/banner.svg" alt="Mike Venneri - IT Manager presso Caffè Aiello: reti, server, client, wireless, automazione" width="100%"></p>
+<p align="center"><img src="assets/banner.svg" alt="Mike Venneri - IT Manager : reti, server, client, wireless, automazione" width="100%"></p>
 
-Gestisco l'infrastruttura informatica di **Caffè Aiello**: rete, server, postazioni e Wi-Fi. Lavoro soprattutto su **Linux**; Windows e macOS li seguo per le postazioni. Quando un lavoro si ripete, lo trasformo in uno strumento, e quelli che funzionano li pubblico qui.
+Gestisco infrastrutture informatiche : rete, server, postazioni e Wi-Fi. Lavoro soprattutto su **Linux**; Windows e macOS li seguo per le postazioni. Quando un lavoro si ripete, lo trasformo in uno strumento, e quelli che funzionano li pubblico qui.
 
 <p>
   <img src="https://img.shields.io/badge/Sistemi-Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Sistemi: Linux">
