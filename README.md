@@ -10,6 +10,12 @@ Gestisco infrastrutture informatiche : rete, server, postazioni e Wi-Fi. Lavoro 
   <img src="https://img.shields.io/badge/Anche-Windows%20%C2%B7%20macOS-5A6A8A?style=flat-square" alt="Anche: Windows e macOS">
 </p>
 
+## Prodotto principale
+
+### [VM ClearCheck](https://github.com/Mivenner/vm-clearcheck)
+Ottimizzazione guidata del PC Windows: misura lo stato del computer, propone interventi spiegati uno per uno, li applica solo con la tua conferma e permette di annullare tutto. Interfaccia, motore e rapporti in italiano e inglese. Livello gratuito e piani Casa/Tecnico.
+**Sito:** https://mivenner.github.io/vm-clearcheck-sito/
+
 ## Strumenti per Linux
 
 <table>
